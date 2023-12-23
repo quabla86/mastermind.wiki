@@ -1,0 +1,7 @@
+# Usage
+Console Application solves a mastermind problem.
+
+A hint has the format digits, number of correct digits, number of digits with correct occurrence 
+0123 1 1
+
+Press enter when all inputs have been entered.
